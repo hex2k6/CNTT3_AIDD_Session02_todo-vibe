@@ -1,6 +1,6 @@
 # Todo CLI — AIDD Session 02
 
-Todo command-line application built with Node.js built-ins only. See `HOP_DONG.md` for the app contract and `lab_guide.md` for the exercise brief.
+Todo command-line application built with Node.js built-ins only. See `HOP_DONG.md` for the app contract. The exercise brief and test suite are supplied separately in the S02_lab package.
 
 ## Run
 
@@ -15,13 +15,13 @@ node todo.js delete 1
 
 The app stores data in `todos.json` beside `todo.js`.
 
-## Verify
+## Verify with the supplied lab files
+
+From this repository directory, with the lab's `starter` directory and `kiem_tra.mjs` alongside it:
 
 ```sh
-node starter/kiem_thu/chay.js 3
-node kiem_tra.mjs .
-node phan_bien_ma_ai/chay_test.js phan_bien_ma_ai/todo-ai
-node kiem_tra.mjs phan-bien phan_bien_ma_ai/todo-ai
+node ../starter/kiem_thu/chay.js 3
+node ../kiem_tra.mjs todo-vibe
 ```
 
-The `phan_bien_ma_ai/todo-ai` directory is a separate Git repository for the code-review exercise.
+The code review exercise is a separate repository under `phan_bien_ma_ai/todo-ai` in the lab materials.
